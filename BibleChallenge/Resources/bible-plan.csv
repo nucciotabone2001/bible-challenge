@@ -1,0 +1,366 @@
+day,reading
+1,Genesis 1–4
+2,Genesis 5–8
+3,Genesis 9–12
+4,Genesis 13–16
+5,Genesis 17–20
+6,Genesis 21–23
+7,Genesis 24–26
+8,Genesis 27–29
+9,Genesis 30–32
+10,Genesis 33–35
+11,Genesis 36–38
+12,Genesis 39–41
+13,Genesis 42–44
+14,Genesis 45–47
+15,Genesis 48–50
+16,Exodus 1–4
+17,Exodus 5–8
+18,Exodus 9–12
+19,Exodus 13–16
+20,Exodus 17–19
+21,Exodus 20–22
+22,Exodus 23–25
+23,Exodus 26–28
+24,Exodus 29–31
+25,Exodus 32–34
+26,Exodus 35–37
+27,Exodus 38–40
+28,Leviticus 1–4
+29,Leviticus 5–8
+30,Leviticus 9–12
+31,Leviticus 13–15
+32,Leviticus 16–18
+33,Leviticus 19–21
+34,Leviticus 22–24
+35,Leviticus 25–27
+36,Numbers 1–4
+37,Numbers 5–8
+38,Numbers 9–12
+39,Numbers 13–15
+40,Numbers 16–18
+41,Numbers 19–21
+42,Numbers 22–24
+43,Numbers 25–27
+44,Numbers 28–30
+45,Numbers 31–33
+46,Numbers 34–36
+47,Deuteronomy 1–4
+48,Deuteronomy 5–8
+49,Deuteronomy 9–12
+50,Deuteronomy 13–16
+51,Deuteronomy 17–19
+52,Deuteronomy 20–22
+53,Deuteronomy 23–25
+54,Deuteronomy 26–28
+55,Deuteronomy 29–31
+56,Deuteronomy 32–34
+57,Joshua 1–4
+58,Joshua 5–8
+59,Joshua 9–12
+60,Joshua 13–15
+61,Joshua 16–18
+62,Joshua 19–21
+63,Joshua 22–24
+64,Judges 1–4
+65,Judges 5–8
+66,Judges 9–12
+67,Judges 13–15
+68,Judges 16–18
+69,Judges 19–21
+70,Ruth 1–4
+71,1 Samuel 1–4
+72,1 Samuel 5–7
+73,1 Samuel 8–10
+74,1 Samuel 11–13
+75,1 Samuel 14–16
+76,1 Samuel 17–19
+77,1 Samuel 20–22
+78,1 Samuel 23–25
+79,1 Samuel 26–28
+80,1 Samuel 29–31
+81,2 Samuel 1–4
+82,2 Samuel 5–8
+83,2 Samuel 9–12
+84,2 Samuel 13–15
+85,2 Samuel 16–18
+86,2 Samuel 19–21
+87,2 Samuel 22–24
+88,1 Kings 1–4
+89,1 Kings 5–7
+90,1 Kings 8–10
+91,1 Kings 11–13
+92,1 Kings 14–16
+93,1 Kings 17–19
+94,1 Kings 20–22
+95,2 Kings 1–4
+96,2 Kings 5–7
+97,2 Kings 8–10
+98,2 Kings 11–13
+99,2 Kings 14–16
+100,2 Kings 17–19
+101,2 Kings 20–22
+102,2 Kings 23–25
+103,1 Chronicles 1–4
+104,1 Chronicles 5–8
+105,1 Chronicles 9–11
+106,1 Chronicles 12–14
+107,1 Chronicles 15–17
+108,1 Chronicles 18–20
+109,1 Chronicles 21–23
+110,1 Chronicles 24–26
+111,1 Chronicles 27–29
+112,2 Chronicles 1–4
+113,2 Chronicles 5–8
+114,2 Chronicles 9–12
+115,2 Chronicles 13–15
+116,2 Chronicles 16–18
+117,2 Chronicles 19–21
+118,2 Chronicles 22–24
+119,2 Chronicles 25–27
+120,2 Chronicles 28–30
+121,2 Chronicles 31–33
+122,2 Chronicles 34–36
+123,Ezra 1–4
+124,Ezra 5–7
+125,Ezra 8–10
+126,Nehemiah 1–4
+127,Nehemiah 5–7
+128,Nehemiah 8–10
+129,Nehemiah 11–13
+130,Esther 1–4
+131,Esther 5–7
+132,Esther 8–10
+133,Job 1–4
+134,Job 5–8
+135,Job 9–12
+136,Job 13–15
+137,Job 16–18
+138,Job 19–21
+139,Job 22–24
+140,Job 25–27
+141,Job 28–30
+142,Job 31–33
+143,Job 34–36
+144,Job 37–39
+145,Job 40–42
+146,Psalms 1–4
+147,Psalms 5–8
+148,Psalms 9–12
+149,Psalms 13–16
+150,Psalms 17–20
+151,Psalms 21–24
+152,Psalms 25–28
+153,Psalms 29–32
+154,Psalms 33–36
+155,Psalms 37–40
+156,Psalms 41–44
+157,Psalms 45–48
+158,Psalms 49–52
+159,Psalms 53–56
+160,Psalms 57–60
+161,Psalms 61–64
+162,Psalms 65–68
+163,Psalms 69–72
+164,Psalms 73–76
+165,Psalms 77–80
+166,Psalms 81–84
+167,Psalms 85–88
+168,Psalms 89–92
+169,Psalms 93–96
+170,Psalms 97–100
+171,Psalms 101–104
+172,Psalms 105–108
+173,Psalms 109–111
+174,Psalms 112–114
+175,Psalms 115–117
+176,Psalms 118–120
+177,Psalms 121–123
+178,Psalms 124–126
+179,Psalms 127–129
+180,Psalms 130–132
+181,Psalms 133–135
+182,Psalms 136–138
+183,Psalms 139–141
+184,Psalms 142–144
+185,Psalms 145–147
+186,Psalms 148–150
+187,Proverbs 1–4
+188,Proverbs 5–7
+189,Proverbs 8–10
+190,Proverbs 11–13
+191,Proverbs 14–16
+192,Proverbs 17–19
+193,Proverbs 20–22
+194,Proverbs 23–25
+195,Proverbs 26–28
+196,Proverbs 29–31
+197,Ecclesiastes 1–3
+198,Ecclesiastes 4–6
+199,Ecclesiastes 7–9
+200,Ecclesiastes 10–12
+201,Song of Solomon 1–4
+202,Song of Solomon 5–8
+203,Isaiah 1–4
+204,Isaiah 5–8
+205,Isaiah 9–12
+206,Isaiah 13–16
+207,Isaiah 17–20
+208,Isaiah 21–24
+209,Isaiah 25–27
+210,Isaiah 28–30
+211,Isaiah 31–33
+212,Isaiah 34–36
+213,Isaiah 37–39
+214,Isaiah 40–42
+215,Isaiah 43–45
+216,Isaiah 46–48
+217,Isaiah 49–51
+218,Isaiah 52–54
+219,Isaiah 55–57
+220,Isaiah 58–60
+221,Isaiah 61–63
+222,Isaiah 64–66
+223,Jeremiah 1–4
+224,Jeremiah 5–8
+225,Jeremiah 9–12
+226,Jeremiah 13–16
+227,Jeremiah 17–19
+228,Jeremiah 20–22
+229,Jeremiah 23–25
+230,Jeremiah 26–28
+231,Jeremiah 29–31
+232,Jeremiah 32–34
+233,Jeremiah 35–37
+234,Jeremiah 38–40
+235,Jeremiah 41–43
+236,Jeremiah 44–46
+237,Jeremiah 47–49
+238,Jeremiah 50–52
+239,Lamentations 1–3
+240,Lamentations 4–5
+241,Ezekiel 1–4
+242,Ezekiel 5–8
+243,Ezekiel 9–12
+244,Ezekiel 13–15
+245,Ezekiel 16–18
+246,Ezekiel 19–21
+247,Ezekiel 22–24
+248,Ezekiel 25–27
+249,Ezekiel 28–30
+250,Ezekiel 31–33
+251,Ezekiel 34–36
+252,Ezekiel 37–39
+253,Ezekiel 40–42
+254,Ezekiel 43–45
+255,Ezekiel 46–48
+256,Daniel 1–3
+257,Daniel 4–6
+258,Daniel 7–9
+259,Daniel 10–12
+260,Hosea 1–4
+261,Hosea 5–8
+262,Hosea 9–11
+263,Hosea 12–14
+264,Joel 1–3
+265,Amos 1–3
+266,Amos 4–6
+267,Amos 7–9
+268,Obadiah 1
+269,Jonah 1–4
+270,Micah 1–4
+271,Micah 5–7
+272,Nahum 1–3
+273,Habakkuk 1–3
+274,Zephaniah 1–3
+275,Haggai 1–2
+276,Zechariah 1–4
+277,Zechariah 5–8
+278,Zechariah 9–11
+279,Zechariah 12–14
+280,Malachi 1–4
+281,Matthew 1–4
+282,Matthew 5–7
+283,Matthew 8–10
+284,Matthew 11–13
+285,Matthew 14–16
+286,Matthew 17–19
+287,Matthew 20–22
+288,Matthew 23–25
+289,Matthew 26–28
+290,Mark 1–4
+291,Mark 5–7
+292,Mark 8–10
+293,Mark 11–13
+294,Mark 14–16
+295,Luke 1–4
+296,Luke 5–8
+297,Luke 9–12
+298,Luke 13–15
+299,Luke 16–18
+300,Luke 19–21
+301,Luke 22–24
+302,John 1–4
+303,John 5–8
+304,John 9–12
+305,John 13–15
+306,John 16–18
+307,John 19–21
+308,Acts 1–4
+309,Acts 5–7
+310,Acts 8–10
+311,Acts 11–13
+312,Acts 14–16
+313,Acts 17–19
+314,Acts 20–22
+315,Acts 23–25
+316,Acts 26–28
+317,Romans 1–4
+318,Romans 5–7
+319,Romans 8–10
+320,Romans 11–13
+321,Romans 14–16
+322,1 Corinthians 1–4
+323,1 Corinthians 5–7
+324,1 Corinthians 8–10
+325,1 Corinthians 11–13
+326,1 Corinthians 14–16
+327,2 Corinthians 1–4
+328,2 Corinthians 5–7
+329,2 Corinthians 8–10
+330,2 Corinthians 11–13
+331,Galatians 1–3
+332,Galatians 4–6
+333,Ephesians 1–3
+334,Ephesians 4–6
+335,Philippians 1–4
+336,Colossians 1–4
+337,1 Thessalonians 1–3
+338,1 Thessalonians 4–5
+339,2 Thessalonians 1–3
+340,1 Timothy 1–3
+341,1 Timothy 4–6
+342,2 Timothy 1–4
+343,Titus 1–3
+344,Philemon 1
+345,Hebrews 1–4
+346,Hebrews 5–7
+347,Hebrews 8–10
+348,Hebrews 11–13
+349,James 1–3
+350,James 4–5
+351,1 Peter 1–3
+352,1 Peter 4–5
+353,2 Peter 1–3
+354,1 John 1–3
+355,1 John 4–5
+356,2 John 1
+357,3 John 1
+358,Jude 1
+359,Revelation 1–4
+360,Revelation 5–7
+361,Revelation 8–10
+362,Revelation 11–13
+363,Revelation 14–16
+364,Revelation 17–19
+365,Revelation 20–22
